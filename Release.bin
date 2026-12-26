@@ -6,8 +6,14 @@ Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: Secretfull - OsmanBurda tweak ve uygulamaları (rootless)
-Date: Sat, 26 Dec 2026 13:32:34 GMT
+Date: Sat, 26 Dec 2026 13:38:47 GMT
 MD5Sum:
  43ea5ac4c92e6623a1ab9cd59354b398 2204 Packages
+ ed78e7f87b0cf6db4eec1fdbe0d4887d 907 Packages.gz
+ 7ef6f51145aff6d7d01b138b3573d099 1026 Packages.bz2
+ 053679c6bf3535be22d349628db61967 960 Packages.xz
 SHA256:
  8352d875f5250ca599c3bf25cc443ac90161853af3ecc83cdad1241c835bb897 2204 Packages
+ 03d8245c41c610a9503d04d7aa9dbd37b03f254cf2601824c4b199085aa859a0 907 Packages.gz
+ cc69399a674c1e7524110fb190cf1addc750aab4041be5e367cfad60a55b85ab 1026 Packages.bz2
+ 7c7fa52f18bf9e8aca89c0054445639feed6c3dc91dbd52dd1331b87557f49a5 960 Packages.xz
