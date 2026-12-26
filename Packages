@@ -13,8 +13,8 @@ Size: 1191174
 MD5sum: 7e3646b06effe6d2e37a924b2613c3b1
 SHA1: 43457e1a2a8d212d4091379eee4a4e7b84a7ffd9
 SHA256: dd26908c8fcf9917c0166d59c455cfcc83951a7237e5436f534fed0169eeb843
-Icon: https://secretfull.pages.dev/icons/com.osmanburda.osmanbrowser.png
-SileoDepiction: https://secretfull.pages.dev/depictions/com.osmanburda.osmanbrowser.json
+Icon: https://secrefull.osmanburdacomeback.workers.dev/icons/com.osmanburda.osmanbrowser.png
+SileoDepiction: https://secrefull.osmanburdacomeback.workers.dev/depictions/com.osmanburda.osmanbrowser.json
 
 Package: com.chargekit
 Name: ChargeKit
@@ -31,8 +31,8 @@ Size: 45650
 MD5sum: 7e5021a161c2ab7bd51fd79f3a19c571
 SHA1: 51201afecd21d7c831526fe691b895def986fa4b
 SHA256: 28e4e8f7e4c52df8855719e6597a7da8739c945fc35496cefd0fa9dd1a3943dd
-Icon: https://secretfull.pages.dev/icons/com.chargekit.png
-SileoDepiction: https://secretfull.pages.dev/depictions/com.chargekit.json
+Icon: https://secrefull.osmanburdacomeback.workers.dev/icons/com.chargekit.png
+SileoDepiction: https://secrefull.osmanburdacomeback.workers.dev/depictions/com.chargekit.json
 
 Package: com.osmanburda.here
 Name: Here
@@ -49,5 +49,5 @@ Size: 1229850
 MD5sum: 4c7ffc9bfaf27f46cfcc6a45f2b1c1f2
 SHA1: 241c222851d0742584eab32c484486f31ed9269b
 SHA256: f0b403fd4b7fe6294ff0908666fef3ee6f3fd7fe3201978797d559cc9fb10c4d
-Icon: https://secretfull.pages.dev/icons/com.osmanburda.here.png
-SileoDepiction: https://secretfull.pages.dev/depictions/com.osmanburda.here.json
+Icon: https://secrefull.osmanburdacomeback.workers.dev/icons/com.osmanburda.here.png
+SileoDepiction: https://secrefull.osmanburdacomeback.workers.dev/depictions/com.osmanburda.here.json
