@@ -1,0 +1,40 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.1",
+ "tintColor": "#8e8e93",
+ "tabs": [
+  {
+   "tabname": "Detaylar",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Şarj limiti, uyarılar, animasyonlar ve istatistik tek pakette.",
+     "useBoldText": false
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- Şarj limiti uyarısı ve doluluk bildirimi\n- Özelleştirilebilir düşük pil uyarıları\n- Şarj animasyonu: stil, renk, boyut, konum\n- Takma/çıkarma sesi ve titreşim\n- Sıcaklık, yavaş şarj ve anormal düşüş uyarıları\n- Zamanlanmış kurallar ve istatistik"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Sürüm",
+     "text": "1.0.0"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Uyumluluk",
+     "text": "iOS 15.0+, rootless"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Geliştirici",
+     "text": "OsmanBurda"
+    }
+   ]
+  }
+ ]
+}

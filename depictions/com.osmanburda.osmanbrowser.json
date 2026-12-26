@@ -1,0 +1,40 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.1",
+ "tintColor": "#8e8e93",
+ "tabs": [
+  {
+   "tabname": "Detaylar",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "WKWebView tabanlı, AI destekli tarayıcı.",
+     "useBoldText": false
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- OsHere Ai\n- Hızlı erişim ve sekmeler\n- Face ID kilidi ve gizli sekme\n- PiP ve medya indirici\n- Yerel ağ sunucusu"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Sürüm",
+     "text": "5.0.1"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Uyumluluk",
+     "text": "iOS 15.0+, rootless"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Geliştirici",
+     "text": "OsmanBurda"
+    }
+   ]
+  }
+ ]
+}

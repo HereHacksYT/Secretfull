@@ -1,0 +1,40 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.1",
+ "tintColor": "#8e8e93",
+ "tabs": [
+  {
+   "tabname": "Detaylar",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Kendi API anahtarınla çalışan floating AI asistan.",
+     "useBoldText": false
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- Ekranda yüzen AI asistan\n- Kendi API anahtarını kullanırsın\n- Ayarlar uygulamasından yapılandırılır"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Sürüm",
+     "text": "3.0.0"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Uyumluluk",
+     "text": "iOS 14.0+, rootless"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Geliştirici",
+     "text": "OsmanBurda"
+    }
+   ]
+  }
+ ]
+}
