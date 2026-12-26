@@ -1,0 +1,19 @@
+Origin: Secretfull
+Label: Secretfull
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64
+Components: main
+Description: Secretfull - OsmanBurda tweak ve uygulamaları (rootless)
+Date: Sat, 26 Dec 2026 10:09:38 GMT
+MD5Sum:
+ 0ae1090ea8fdd27f120f2fe73c0ece2f 2084 Packages
+ 940199631360a880b28f6f41d52cca52 895 Packages.gz
+ 7fce4eedf182a3098b32699801b3029b 1010 Packages.bz2
+ 03679c35fc1e4383ce4f7770287819c4 948 Packages.xz
+SHA256:
+ 398f63f60181ac5c3ad86359eea009c857a3c36ff92e295312cba4501e595061 2084 Packages
+ 76e23b88874b8e89e03e6ae0ffb9cf7550d809dc383a183576e6111d6c60248b 895 Packages.gz
+ ea1cf89e123cb8047265f829347f05b4b0d0a775e8f8871574b04936c808823f 1010 Packages.bz2
+ f47c92b4bd7585e8c685f54e68d4a3d6f9ff3b8f0f79b3fca316ea3a044077b0 948 Packages.xz

@@ -1,0 +1,8 @@
+/Packages
+  Content-Type: text/plain; charset=utf-8
+/Release
+  Content-Type: text/plain; charset=utf-8
+/*
+  Cache-Control: public, max-age=0, must-revalidate
+/debs/*
+  Content-Type: application/vnd.debian.binary-package
